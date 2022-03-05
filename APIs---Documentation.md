@@ -1,8 +1,8 @@
 
-# API1: Inserting a new client inthe clientdetails Table
+# API1: Inserting a new client in the clientdetails Table
 ## Post Request
 
-This API tAkes in the signup details of the users, stores it in the database and returns back a tracking ID Unique for every user.
+This API takes in the signup details of the users, stores them in the database, and returns back a tracking ID Unique for every user.
 
 ## URL: http://localhost:8080/stars
 ### Sample request Body:
