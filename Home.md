@@ -1,4 +1,8 @@
-Welcome to the AutoServ wiki!
+# AutoServ
+
+AutoServ is a user-friendly Automobile Service Management system which provides efficient means to schedule, track, manage and renumerate for motor services.
+
+## Backend
 
 [APIs Documentation](https://github.com/bawejahritik/AutoServ/wiki/APIs---Documentation)
 
