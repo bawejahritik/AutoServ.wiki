@@ -12,7 +12,7 @@
 ### UI Design
 Link to Jamboard: https://jamboard.google.com/d/16C0-aCpWdahX1h78SHSJIZL9Dw5H1KbxJU_rImTVPSg/edit?usp=sharing
 
-## Components
+# Components
 
 ### Navigation Bar
 <p><em>Angular material toolbar that acts as header and contains logo and material buttons - Home, Services, Schedule, Track, Contact Us, Login with routing to corresponding components</em><p>
