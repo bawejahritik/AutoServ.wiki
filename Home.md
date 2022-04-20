@@ -15,4 +15,6 @@ AutoServ is a user-friendly Automobile Service Management system that provides e
 
 [Sprint 2](https://github.com/bawejahritik/AutoServ/blob/main/sprint2.md)
 
-[Sprint 3](https://github.com/bawejahritik/AutoServ/blob/efea4e215efedee708fba3ecfa4f98c09c142844/sprint3.md)
+[Sprint 3](https://github.com/bawejahritik/AutoServ/blob/main/sprint3.md)
+
+[Sprint 4](https://github.com/bawejahritik/AutoServ/blob/main/sprint4.md)
