@@ -34,13 +34,13 @@ Link to Jamboard: https://jamboard.google.com/d/16C0-aCpWdahX1h78SHSJIZL9Dw5H1Kb
 <p><em>Angular material form that takes input from user for fields - first name, last name, phone number, email, car registration number, service type and service date. Contains submit (to be configured in further sprints) and clear button.</em> 
 <p><img src="https://user-images.githubusercontent.com/42437530/152623775-4c76d481-a31d-4c6d-a136-1501a268b763.png" alt="appointment-form"></p>
 
-### Service Tracking
-<p><em>Tracking page shows service details and Progress bar created to track status of service.</em><p>
-<p><em><img src="https://user-images.githubusercontent.com/42437530/163660685-f22aef28-a24d-43ac-8e0b-0761aa3249d7.png"></em></p>
-
 ### Successful Appointment Response
 <p><em>User gets response for successful appointment booking. User also receives 'Tracking ID' for scheduled appointment.</em></p>
 <p><img src="https://user-images.githubusercontent.com/42437530/163661051-7a359a5e-9e79-48a9-8d89-ad814a6b0237.png"></p>
+
+### Service Tracking
+<p><em>Tracking page shows service details and Progress bar created to track status of service.</em><p>
+<p><em><img src="https://user-images.githubusercontent.com/42437530/163660685-f22aef28-a24d-43ac-8e0b-0761aa3249d7.png"></em></p>
 
 ### Service Component
 <p><em>Service component shows details of services offered. Book Now button navigates to Schedule component allowing user to book prefered service after learning about what all is offered in that service.</em></p>
