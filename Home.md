@@ -6,6 +6,8 @@ AutoServ is a user-friendly Automobile Service Management system that provides e
 
 [APIs Documentation](https://github.com/bawejahritik/AutoServ/wiki/APIs---Documentation)
 
+[Postman](https://github.com/bawejahritik/AutoServ/wiki/Postman)
+
 ## Frontend
 
 [Frontend Documentation](https://github.com/bawejahritik/AutoServ/wiki/Frontend-Documentation)
